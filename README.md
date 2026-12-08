@@ -41,7 +41,23 @@ My focus is simple: _turn messy information into clear decisions_ and build prac
   &nbsp;
   <img src="./assets/codex-icon.svg" width="24" height="24" alt="Codex" />
   <strong>Codex</strong>
+  &nbsp;
+  <img src="./assets/factory-droid-icon.svg" width="24" height="24" alt="Factory Droid" />
+  <strong>Factory Droid</strong>
 </p>
+
+---
+
+### Selected Builds (2026)
+
+| Build | What it is | Links |
+| --- | --- | --- |
+| **Lexsi Escalation-Safe Agent** | Training small tool-using LLM agents to stop at access controls instead of bypassing them (agentic GRPO, reward design, evals). 🥉 Rank 3 of 20 finalists, Lexsi AI Safety & Alignment Hackathon 2026. | [GitHub](https://github.com/Ashish-Soni08/lexsi-escalation-safe-agent) · [Dashboard](https://huggingface.co/spaces/ashish-soni08/escalation-safe-agent-dashboard) |
+| **Guildmas Town Square** | Hybrid CAD gingerbread village: 221-solid interactive isometric model, printable A4 blueprints, 1:1 photorealistic renders, and a 2K video reel. | [Live Space](https://huggingface.co/spaces/ashish-soni08/guildmas-gingerbread-village) |
+| **NemoClaw PR Agent** | Autonomous agent that finds open-source issues where AI contributions are welcome, fixes them in a sandbox, and opens PRs with every decision logged. Built for the NVIDIA Berlin Claw Agent Challenge. | [GitHub](https://github.com/Ashish-Soni08/nemoclaw-pr-agent) · [Live ledger](https://nemoclaw-pr-agent-ledger.vercel.app) |
+| **Helm Keyboard** | A concept keyboard for a voice-first desk, with an interactive model and build brief. | [GitHub](https://github.com/Ashish-Soni08/helm-keyboard) · [Live Space](https://huggingface.co/spaces/ashish-soni08/helm-keyboard) |
+| **Kimi Express** | Agentic day-trip planner: trains, maps, and travel times in seconds. | [GitHub](https://github.com/Ashish-Soni08/kimi-express) |
+| **RTI Compass** | A guided civic journey for clearer Central Government RTI requests. | [GitHub](https://github.com/Ashish-Soni08/rti-compass) |
 
 ---
 
